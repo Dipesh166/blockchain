@@ -1,5 +1,5 @@
 {
-	"id": "4a3f14b72acb7c3d948970c33a61069f",
+	"id": "c5d3d5d9031cbce81578a0fc8fbcf3f8",
 	"_format": "hh-sol-build-info-1",
 	"solcVersion": "0.8.34",
 	"solcLongVersion": "0.8.34+commit.80d5c536",
@@ -7,7 +7,7 @@
 		"language": "Solidity",
 		"sources": {
 			"contracts/types/DeworkTypes.sol": {
-				"content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\n\r\n\r\nstruct FreeLancerProfile {\r\n    uint256 id;\r\n    string name;\r\n    address wallet;\r\n    uint8 experienceYears;\r\n    bool isAvailableHire;\r\n    uint256 hourlyRateWei;\r\n}"
+				"content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\n\r\n\r\nstruct FreeLancerProfile {\r\n    uint256 id;\r\n    string name;\r\n    address wallet;\r\n    uint8 experienceYears;\r\n    bool isAvailableHire;\r\n    uint256 hourlyRateWei;\r\n}\r\n\r\n\r\nstruct EmployerProfile {\r\n    uint256 id;\r\n    string name;\r\n    address wallet;\r\n    bool isHiring;\r\n}"
 			}
 		},
 		"settings": {
@@ -44,11 +44,14 @@
 				"ast": {
 					"absolutePath": "contracts/types/DeworkTypes.sol",
 					"exportedSymbols": {
+						"EmployerProfile": [
+							23
+						],
 						"FreeLancerProfile": [
 							14
 						]
 					},
-					"id": 15,
+					"id": 24,
 					"license": "GPL-3.0",
 					"nodeType": "SourceUnit",
 					"nodes": [
@@ -237,12 +240,133 @@
 							"name": "FreeLancerProfile",
 							"nameLocation": "83:17:0",
 							"nodeType": "StructDefinition",
-							"scope": 15,
+							"scope": 24,
 							"src": "76:168:0",
+							"visibility": "public"
+						},
+						{
+							"canonicalName": "EmployerProfile",
+							"id": 23,
+							"members": [
+								{
+									"constant": false,
+									"id": 16,
+									"mutability": "mutable",
+									"name": "id",
+									"nameLocation": "288:2:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 23,
+									"src": "280:10:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint256",
+										"typeString": "uint256"
+									},
+									"typeName": {
+										"id": 15,
+										"name": "uint256",
+										"nodeType": "ElementaryTypeName",
+										"src": "280:7:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint256",
+											"typeString": "uint256"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 18,
+									"mutability": "mutable",
+									"name": "name",
+									"nameLocation": "304:4:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 23,
+									"src": "297:11:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 17,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "297:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 20,
+									"mutability": "mutable",
+									"name": "wallet",
+									"nameLocation": "323:6:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 23,
+									"src": "315:14:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_address",
+										"typeString": "address"
+									},
+									"typeName": {
+										"id": 19,
+										"name": "address",
+										"nodeType": "ElementaryTypeName",
+										"src": "315:7:0",
+										"stateMutability": "nonpayable",
+										"typeDescriptions": {
+											"typeIdentifier": "t_address",
+											"typeString": "address"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 22,
+									"mutability": "mutable",
+									"name": "isHiring",
+									"nameLocation": "341:8:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 23,
+									"src": "336:13:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_bool",
+										"typeString": "bool"
+									},
+									"typeName": {
+										"id": 21,
+										"name": "bool",
+										"nodeType": "ElementaryTypeName",
+										"src": "336:4:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_bool",
+											"typeString": "bool"
+										}
+									},
+									"visibility": "internal"
+								}
+							],
+							"name": "EmployerProfile",
+							"nameLocation": "257:15:0",
+							"nodeType": "StructDefinition",
+							"scope": 24,
+							"src": "250:103:0",
 							"visibility": "public"
 						}
 					],
-					"src": "39:205:0"
+					"src": "39:314:0"
 				},
 				"id": 0
 			}

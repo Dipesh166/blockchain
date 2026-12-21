@@ -24,6 +24,40 @@
 						"type": "uint256"
 					}
 				],
+				"name": "employerProfile",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "id",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "wallet",
+						"type": "address"
+					},
+					{
+						"internalType": "bool",
+						"name": "isHiring",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
 				"name": "freelancerProfile",
 				"outputs": [
 					{
@@ -54,6 +88,19 @@
 					{
 						"internalType": "uint256",
 						"name": "hourlyRateWei",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getNumberOFEmployerRegistered",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
 						"type": "uint256"
 					}
 				],
@@ -108,6 +155,19 @@
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					}
+				],
+				"name": "registeredEmployerProfile",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
 			}
 		],
 		"devdoc": {
@@ -138,19 +198,19 @@
 	},
 	"sources": {
 		"contracts/Dwork.sol": {
-			"keccak256": "0x0969d046ec8aa33f407331dbe104f3d73b646db56e161e120423a73224e82e55",
+			"keccak256": "0x91dc9771241f3c4b56b9a48df0f7034abac0642b8a2b344c1310600bafd7f715",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://0c6b2663f8af47410d90f535ebf2eacfe39d7ae27de478c4779ba537e3795b4a",
-				"dweb:/ipfs/QmPu3aafq6r2HiFBgi13ofVn6S2g8YWSYUHppik3km44DF"
+				"bzz-raw://1231e9196929f6e50db90fb4899c3c18628050c56f292bfb69242e596dc19146",
+				"dweb:/ipfs/QmQQ3n1YvEecKKQmbZCsUigEyK933p3aW1sD3eRt4vBWXy"
 			]
 		},
 		"contracts/types/DeworkTypes.sol": {
-			"keccak256": "0x93b1db0108c3e381e136425cffed8aa67185f2c0a8fa3bf3e84a87047e0c23d2",
+			"keccak256": "0xc68eaea6bb51c068e5ba71a03b2bd932f6ab832710bba417548474817a85d687",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://160f7fb6753c06a8598d21fa7db757a22d8e603750b498a5ff0e3315d34d75d0",
-				"dweb:/ipfs/QmXk4LncGmCcXB7GRAHasXbikhrqdi2xu3R5aXFU8GTW7A"
+				"bzz-raw://a14d8712dc1cda49f30547981901a6a99c61a19bb29b5b32ebf2f300b362b373",
+				"dweb:/ipfs/QmPeAYhGjzRWX8i79QPcRchXejqJtveJyu7JEvv5dATW71"
 			]
 		}
 	},

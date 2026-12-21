@@ -11,3 +11,11 @@ struct FreeLancerProfile {
     bool isAvailableHire;
     uint256 hourlyRateWei;
 }
+
+
+struct EmployerProfile {
+    uint256 id;
+    string name;
+    address wallet;
+    bool isHiring;
+}
